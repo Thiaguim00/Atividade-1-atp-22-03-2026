@@ -1,0 +1,14 @@
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\bin\Debug\net9.0\Atividade.exe
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\bin\Debug\net9.0\Atividade.deps.json
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\bin\Debug\net9.0\Atividade.runtimeconfig.json
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\bin\Debug\net9.0\Atividade.dll
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\bin\Debug\net9.0\Atividade.pdb
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\obj\Debug\net9.0\Atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\obj\Debug\net9.0\Atividade.AssemblyInfoInputs.cache
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\obj\Debug\net9.0\Atividade.AssemblyInfo.cs
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\obj\Debug\net9.0\Atividade.csproj.CoreCompileInputs.cache
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\obj\Debug\net9.0\Atividade.dll
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\obj\Debug\net9.0\refint\Atividade.dll
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\obj\Debug\net9.0\Atividade.pdb
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\obj\Debug\net9.0\Atividade.genruntimeconfig.cache
+C:\Users\Thiago\Desktop\Atividade de Atp\atp atividade semana 1\Atividade\obj\Debug\net9.0\ref\Atividade.dll
